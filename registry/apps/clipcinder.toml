@@ -5,3 +5,8 @@ alternatives_to = [
 ]
 category = "games"
 gui = true
+
+[install.windows]
+type = "exe"
+asset_pattern = "ClipCinder-Setup.exe"
+arches = ["x86_64"]
